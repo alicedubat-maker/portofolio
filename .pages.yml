@@ -1,0 +1,51 @@
+# Configuration de Pages CMS (https://pagescms.org/docs/configuration/), tenue à jour par Revel.
+settings:
+  content:
+    merge: true
+
+content:
+  - name: projects
+    label: Projects
+    type: collection
+    path: content/projects
+    filename: "{primary}.md"
+    view:
+      primary: title
+    fields:
+      - name: title
+        label: Title
+        type: string
+      - name: order
+        label: Order
+        type: number
+      - name: cover
+        label: Cover
+        type: image
+      - name: cover_alt
+        label: Cover alt
+        type: string
+      - name: year
+        label: Year
+        type: string
+      - name: client
+        label: Client
+        type: string
+      - name: role
+        label: Role
+        type: string
+      - name: summary
+        label: Summary
+        type: text
+      - name: tags
+        label: Tags
+        type: string
+        list: true
+      - name: link
+        label: Link
+        type: string
+      - name: slug
+        label: Slug
+        type: string
+      - name: tags_dark
+        label: Tags on dark cover
+        type: boolean
