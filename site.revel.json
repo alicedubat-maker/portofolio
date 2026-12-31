@@ -911,44 +911,14 @@
                         },
                         {
                           "name": "data-revel-name",
-                          "value": "Hero"
+                          "value": "Hero (caché, avant refonte)"
+                        },
+                        {
+                          "name": "data-revel-hidden",
+                          "value": "undefined"
                         }
                       ],
                       "children": [
-                        {
-                          "node": "element",
-                          "id": "herottl1",
-                          "tag": "h1",
-                          "attrs": [
-                            {
-                              "name": "class",
-                              "value": "hero-title on-texture"
-                            }
-                          ],
-                          "children": [
-                            {
-                              "node": "text",
-                              "text": "Un site web ce n'est pas qu'une vitrine, c'est une expérience."
-                            }
-                          ]
-                        },
-                        {
-                          "node": "element",
-                          "id": "herosub1",
-                          "tag": "p",
-                          "attrs": [
-                            {
-                              "name": "class",
-                              "value": "hero-subtitle on-texture"
-                            }
-                          ],
-                          "children": [
-                            {
-                              "node": "text",
-                              "text": "Créons une identité qui marque."
-                            }
-                          ]
-                        },
                         {
                           "node": "element",
                           "id": "heroact1",
@@ -957,18 +927,6 @@
                             {
                               "name": "class",
                               "value": "hero-actions"
-                            }
-                          ],
-                          "children": [
-                            {
-                              "node": "use",
-                              "id": "herocta1",
-                              "component": "nav-button",
-                              "args": {
-                                "label": "\"CONTACT\"",
-                                "link": "\"/#contact\"",
-                                "solid": "true"
-                              }
                             }
                           ]
                         }
@@ -1062,7 +1020,7 @@
                                     {
                                       "node": "element",
                                       "id": "st3xa6jx",
-                                      "tag": "h1",
+                                      "tag": "p",
                                       "attrs": [
                                         {
                                           "name": "class",
@@ -1159,6 +1117,155 @@
                         }
                       ],
                       "children": [
+                        {
+                          "node": "element",
+                          "id": "gwdkpm63",
+                          "tag": "div",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "hero-intro"
+                            },
+                            {
+                              "name": "data-revel-name",
+                              "value": "Intro (nom, métiers, contact)"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "element",
+                              "id": "risoz93v",
+                              "tag": "h1",
+                              "attrs": [
+                                {
+                                  "name": "class",
+                                  "value": "hero-name"
+                                }
+                              ],
+                              "children": [
+                                {
+                                  "node": "text",
+                                  "text": "ALICE DUBAT"
+                                }
+                              ]
+                            },
+                            {
+                              "node": "element",
+                              "id": "of9q6ok4",
+                              "tag": "ul",
+                              "attrs": [
+                                {
+                                  "name": "class",
+                                  "value": "hero-roles"
+                                }
+                              ],
+                              "children": [
+                                {
+                                  "node": "element",
+                                  "id": "nv3jnn3e",
+                                  "tag": "li",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "hero-role list-item"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "Product designer"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "node": "element",
+                                  "id": "t0je2mrr",
+                                  "tag": "li",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "hero-role list-item-2"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "ux ui"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "node": "element",
+                                  "id": "mq0p5b0m",
+                                  "tag": "li",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "hero-role list-item-3"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "illustrations"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "node": "element",
+                              "id": "gh3yd31g",
+                              "tag": "p",
+                              "attrs": [
+                                {
+                                  "name": "class",
+                                  "value": "hero-contact"
+                                }
+                              ],
+                              "children": [
+                                {
+                                  "node": "element",
+                                  "id": "nc8btean",
+                                  "tag": "span",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "hero-contact-label"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "contact :"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "node": "element",
+                                  "id": "r42ttg1w",
+                                  "tag": "a",
+                                  "attrs": [
+                                    {
+                                      "name": "class",
+                                      "value": "hero-contact-link"
+                                    },
+                                    {
+                                      "name": "href",
+                                      "value": "mailto:alice.dubat@gmail.com"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "node": "text",
+                                      "text": "alice.dubat@gmail.com"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
                         {
                           "node": "element",
                           "id": "ywassikf",
@@ -2939,6 +3046,10 @@
                                 {
                                   "name": "class",
                                   "value": "section2-box-box"
+                                },
+                                {
+                                  "name": "data-revel-appear",
+                                  "value": "fade dur=0.6 replay"
                                 }
                               ],
                               "children": [
@@ -2994,6 +3105,10 @@
                                 {
                                   "name": "data-revel-name",
                                   "value": "Légende montre"
+                                },
+                                {
+                                  "name": "data-revel-appear",
+                                  "value": "fade dur=0.6 replay"
                                 }
                               ],
                               "children": [
@@ -3045,6 +3160,10 @@
                                 {
                                   "name": "class",
                                   "value": "section2-box-box-3"
+                                },
+                                {
+                                  "name": "data-revel-appear",
+                                  "value": "fade dur=0.6 replay"
                                 }
                               ],
                               "children": [
@@ -3100,6 +3219,10 @@
                                 {
                                   "name": "class",
                                   "value": "section2-box-box-4"
+                                },
+                                {
+                                  "name": "data-revel-appear",
+                                  "value": "fade dur=0.6 replay"
                                 }
                               ],
                               "children": [
@@ -3155,6 +3278,10 @@
                                 {
                                   "name": "class",
                                   "value": "section2-box-box-5"
+                                },
+                                {
+                                  "name": "data-revel-appear",
+                                  "value": "fade dur=0.6 replay"
                                 }
                               ],
                               "children": [
@@ -3214,6 +3341,10 @@
                                 {
                                   "name": "data-revel-name",
                                   "value": "Légende genou"
+                                },
+                                {
+                                  "name": "data-revel-appear",
+                                  "value": "fade dur=0.6 replay"
                                 }
                               ],
                               "children": [
@@ -3250,6 +3381,117 @@
                                       }
                                     }
                                   ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "node": "element",
+                          "id": "ks9a9bvf",
+                          "tag": "div",
+                          "attrs": [
+                            {
+                              "name": "class",
+                              "value": "collage-steps"
+                            },
+                            {
+                              "name": "aria-hidden",
+                              "value": "true"
+                            },
+                            {
+                              "name": "data-revel-name",
+                              "value": "Repères de défilement (légendes 01 à 06)"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "node": "element",
+                              "id": "a64gvikz",
+                              "tag": "div",
+                              "attrs": [
+                                {
+                                  "name": "class",
+                                  "value": "collage-step"
+                                },
+                                {
+                                  "name": "data-revel-on",
+                                  "value": "view class:is-active .section2-box-box"
+                                }
+                              ]
+                            },
+                            {
+                              "node": "element",
+                              "id": "f9bqop7p",
+                              "tag": "div",
+                              "attrs": [
+                                {
+                                  "name": "class",
+                                  "value": "collage-step"
+                                },
+                                {
+                                  "name": "data-revel-on",
+                                  "value": "view class:is-active .section2-box-box-3"
+                                }
+                              ]
+                            },
+                            {
+                              "node": "element",
+                              "id": "grlc79vp",
+                              "tag": "div",
+                              "attrs": [
+                                {
+                                  "name": "class",
+                                  "value": "collage-step"
+                                },
+                                {
+                                  "name": "data-revel-on",
+                                  "value": "view class:is-active .section2-box-box-2"
+                                }
+                              ]
+                            },
+                            {
+                              "node": "element",
+                              "id": "whw2j8xb",
+                              "tag": "div",
+                              "attrs": [
+                                {
+                                  "name": "class",
+                                  "value": "collage-step"
+                                },
+                                {
+                                  "name": "data-revel-on",
+                                  "value": "view class:is-active .section2-box-box-4"
+                                }
+                              ]
+                            },
+                            {
+                              "node": "element",
+                              "id": "vn0pu1ga",
+                              "tag": "div",
+                              "attrs": [
+                                {
+                                  "name": "class",
+                                  "value": "collage-step"
+                                },
+                                {
+                                  "name": "data-revel-on",
+                                  "value": "view class:is-active .caption-knee"
+                                }
+                              ]
+                            },
+                            {
+                              "node": "element",
+                              "id": "dlt58ek8",
+                              "tag": "div",
+                              "attrs": [
+                                {
+                                  "name": "class",
+                                  "value": "collage-step"
+                                },
+                                {
+                                  "name": "data-revel-on",
+                                  "value": "view class:is-active .section2-box-box-5"
                                 }
                               ]
                             }
@@ -3310,29 +3552,6 @@
                                     {
                                       "name": "class",
                                       "value": "framer-text framer-text--p-6"
-                                    }
-                                  ],
-                                  "children": [
-                                    {
-                                      "node": "element",
-                                      "id": "abtlnk01",
-                                      "tag": "a",
-                                      "attrs": [
-                                        {
-                                          "name": "class",
-                                          "value": "about-link on-texture"
-                                        },
-                                        {
-                                          "name": "href",
-                                          "value": "/a-propos/"
-                                        }
-                                      ],
-                                      "children": [
-                                        {
-                                          "node": "text",
-                                          "text": "Frontal Body Plane, Azazel //: Alice Dubat"
-                                        }
-                                      ]
                                     }
                                   ]
                                 }
@@ -18627,6 +18846,30 @@
           {
             "prop": "--folder-top",
             "value": "calc(var(--size-header-height) + (100svh - var(--size-header-height) - 40px - var(--folder-width) * 0.7213) / 2)"
+          },
+          {
+            "prop": "--collage-hero-width",
+            "value": "min(calc(100vw - 2 * var(--page-gutter)), calc((100svh - var(--size-header-height) - 40px) * 1.1447), 1200px)"
+          },
+          {
+            "prop": "--collage-hero-top",
+            "value": "calc((100svh + var(--size-header-height) - var(--collage-hero-width) * 0.8736) / 2)"
+          },
+          {
+            "prop": "--collage-step",
+            "value": "45svh"
+          },
+          {
+            "prop": "--collage-label-extra",
+            "value": "clamp(0px, (100vw - var(--collage-hero-width)) / 2 - var(--page-gutter) - 40px, 220px)"
+          },
+          {
+            "prop": "--collage-hero-width-mobile",
+            "value": "min(calc(100vw * 2), calc((100svh - var(--size-header-height) - 20px) * 1.1447))"
+          },
+          {
+            "prop": "--collage-hero-top-mobile",
+            "value": "calc((100svh + var(--size-header-height) - var(--collage-hero-width-mobile) * 0.8736) / 2)"
           }
         ]
       },
@@ -26268,15 +26511,15 @@
         "decls": [
           {
             "prop": "align-content",
-            "value": "center"
+            "value": "stretch"
           },
           {
             "prop": "align-items",
-            "value": "center"
+            "value": "start"
           },
           {
             "prop": "display",
-            "value": "flex"
+            "value": "grid"
           },
           {
             "prop": "flex",
@@ -26288,15 +26531,15 @@
           },
           {
             "prop": "gap",
-            "value": "38px"
+            "value": "0"
           },
           {
             "prop": "height",
-            "value": "auto"
+            "value": "calc(var(--collage-hero-top) + var(--collage-hero-width) * 0.8736 + 8 * var(--collage-step))"
           },
           {
             "prop": "justify-content",
-            "value": "center"
+            "value": "stretch"
           },
           {
             "prop": "overflow",
@@ -26304,7 +26547,7 @@
           },
           {
             "prop": "padding",
-            "value": "0 var(--page-gutter) var(--space-about-bottom)"
+            "value": "0"
           },
           {
             "prop": "position",
@@ -26320,7 +26563,11 @@
           },
           {
             "prop": "max-width",
-            "value": "var(--container-max)"
+            "value": "none"
+          },
+          {
+            "prop": "grid-template-columns",
+            "value": "minmax(0, 1fr)"
           }
         ]
       },
@@ -26343,15 +26590,39 @@
           },
           {
             "prop": "position",
-            "value": "relative"
+            "value": "sticky"
           },
           {
             "prop": "width",
-            "value": "var(--collage-width)"
+            "value": "var(--collage-hero-width)"
           },
           {
             "prop": "aspect-ratio",
             "value": "894 / 781"
+          },
+          {
+            "prop": "top",
+            "value": "var(--collage-hero-top)"
+          },
+          {
+            "prop": "margin-top",
+            "value": "var(--collage-hero-top)"
+          },
+          {
+            "prop": "grid-row",
+            "value": "1"
+          },
+          {
+            "prop": "grid-column",
+            "value": "1"
+          },
+          {
+            "prop": "justify-self",
+            "value": "center"
+          },
+          {
+            "prop": "align-self",
+            "value": "start"
           }
         ]
       },
@@ -26370,7 +26641,7 @@
           },
           {
             "prop": "display",
-            "value": "flex"
+            "value": "none"
           },
           {
             "prop": "flex",
@@ -26394,7 +26665,7 @@
           },
           {
             "prop": "left",
-            "value": "2.6846%"
+            "value": "calc(2.6846% - var(--collage-label-extra))"
           },
           {
             "prop": "overflow",
@@ -26414,7 +26685,7 @@
           },
           {
             "prop": "width",
-            "value": "42.7293%"
+            "value": "calc(42.7293% + var(--collage-label-extra))"
           },
           {
             "prop": "z-index",
@@ -26445,7 +26716,7 @@
           },
           {
             "prop": "display",
-            "value": "flex"
+            "value": "none"
           },
           {
             "prop": "flex",
@@ -26469,7 +26740,7 @@
           },
           {
             "prop": "left",
-            "value": "2.6846%"
+            "value": "calc(2.6846% - var(--collage-label-extra))"
           },
           {
             "prop": "overflow",
@@ -26489,7 +26760,7 @@
           },
           {
             "prop": "width",
-            "value": "31.6555%"
+            "value": "calc(31.6555% + var(--collage-label-extra))"
           },
           {
             "prop": "z-index",
@@ -26559,7 +26830,7 @@
           },
           {
             "prop": "display",
-            "value": "flex"
+            "value": "none"
           },
           {
             "prop": "flex",
@@ -26603,7 +26874,7 @@
           },
           {
             "prop": "width",
-            "value": "45.4139%"
+            "value": "calc(45.4139% + var(--collage-label-extra))"
           },
           {
             "prop": "z-index",
@@ -26669,7 +26940,7 @@
           },
           {
             "prop": "display",
-            "value": "flex"
+            "value": "none"
           },
           {
             "prop": "flex",
@@ -26713,7 +26984,7 @@
           },
           {
             "prop": "width",
-            "value": "33.6689%"
+            "value": "calc(33.6689% + var(--collage-label-extra))"
           },
           {
             "prop": "z-index",
@@ -26787,7 +27058,7 @@
           },
           {
             "prop": "display",
-            "value": "flex"
+            "value": "none"
           },
           {
             "prop": "flex",
@@ -26811,7 +27082,7 @@
           },
           {
             "prop": "left",
-            "value": "2.6846%"
+            "value": "calc(2.6846% - var(--collage-label-extra))"
           },
           {
             "prop": "overflow",
@@ -26827,7 +27098,7 @@
           },
           {
             "prop": "width",
-            "value": "40.8277%"
+            "value": "calc(40.8277% + var(--collage-label-extra))"
           },
           {
             "prop": "z-index",
@@ -26977,6 +27248,422 @@
           {
             "prop": "z-index",
             "value": "1"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "hrostp01",
+        "selector": ".section2-box-box.is-active",
+        "decls": [
+          {
+            "prop": "display",
+            "value": "flex"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "hrostp02",
+        "selector": ".section2-box-box-2.is-active",
+        "decls": [
+          {
+            "prop": "display",
+            "value": "flex"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "hrostp03",
+        "selector": ".section2-box-box-3.is-active",
+        "decls": [
+          {
+            "prop": "display",
+            "value": "flex"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "hrostp04",
+        "selector": ".section2-box-box-4.is-active",
+        "decls": [
+          {
+            "prop": "display",
+            "value": "flex"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "hrostp05",
+        "selector": ".section2-box-box-5.is-active",
+        "decls": [
+          {
+            "prop": "display",
+            "value": "flex"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "hrostp06",
+        "selector": ".caption-knee.is-active",
+        "decls": [
+          {
+            "prop": "display",
+            "value": "flex"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "hrostp07",
+        "selector": ".collage-steps",
+        "decls": [
+          {
+            "prop": "grid-row",
+            "value": "1"
+          },
+          {
+            "prop": "grid-column",
+            "value": "1"
+          },
+          {
+            "prop": "justify-self",
+            "value": "start"
+          },
+          {
+            "prop": "align-self",
+            "value": "stretch"
+          },
+          {
+            "prop": "width",
+            "value": "1px"
+          },
+          {
+            "prop": "display",
+            "value": "flex"
+          },
+          {
+            "prop": "flex-direction",
+            "value": "column"
+          },
+          {
+            "prop": "padding-top",
+            "value": "calc(100svh + var(--collage-step) * 2)"
+          },
+          {
+            "prop": "gap",
+            "value": "var(--collage-step)"
+          },
+          {
+            "prop": "pointer-events",
+            "value": "none"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "hrostp08",
+        "selector": ".collage-step",
+        "decls": [
+          {
+            "prop": "position",
+            "value": "sticky"
+          },
+          {
+            "prop": "top",
+            "value": "0"
+          },
+          {
+            "prop": "flex",
+            "value": "0 0 1px"
+          },
+          {
+            "prop": "width",
+            "value": "1px"
+          },
+          {
+            "prop": "height",
+            "value": "1px"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "hroint01",
+        "selector": ".hero-intro",
+        "decls": [
+          {
+            "prop": "grid-row",
+            "value": "1"
+          },
+          {
+            "prop": "grid-column",
+            "value": "1"
+          },
+          {
+            "prop": "align-self",
+            "value": "start"
+          },
+          {
+            "prop": "justify-self",
+            "value": "start"
+          },
+          {
+            "prop": "height",
+            "value": "100svh"
+          },
+          {
+            "prop": "display",
+            "value": "flex"
+          },
+          {
+            "prop": "flex-direction",
+            "value": "column"
+          },
+          {
+            "prop": "justify-content",
+            "value": "flex-end"
+          },
+          {
+            "prop": "align-items",
+            "value": "flex-start"
+          },
+          {
+            "prop": "gap",
+            "value": "calc(var(--space-s) * 2)"
+          },
+          {
+            "prop": "padding",
+            "value": "0 var(--page-gutter) var(--space-section-title)"
+          },
+          {
+            "prop": "position",
+            "value": "relative"
+          },
+          {
+            "prop": "z-index",
+            "value": "2"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "hroint02",
+        "selector": ".hero-name",
+        "decls": [
+          {
+            "prop": "color",
+            "value": "var(--couleur-1)"
+          },
+          {
+            "prop": "background-color",
+            "value": "var(--noir)"
+          },
+          {
+            "prop": "font-family",
+            "value": "\"Minitel Regular\", monospace"
+          },
+          {
+            "prop": "font-size",
+            "value": "79.708px"
+          },
+          {
+            "prop": "font-weight",
+            "value": "400"
+          },
+          {
+            "prop": "letter-spacing",
+            "value": "-0.19em"
+          },
+          {
+            "prop": "line-height",
+            "value": "1"
+          },
+          {
+            "prop": "margin",
+            "value": "0"
+          },
+          {
+            "prop": "padding",
+            "value": "0.1em 0.4em 0.1em 0.2em"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "hroint03",
+        "selector": ".hero-roles",
+        "decls": [
+          {
+            "prop": "display",
+            "value": "flex"
+          },
+          {
+            "prop": "flex-direction",
+            "value": "column"
+          },
+          {
+            "prop": "align-items",
+            "value": "flex-start"
+          },
+          {
+            "prop": "margin",
+            "value": "0"
+          },
+          {
+            "prop": "padding",
+            "value": "0"
+          },
+          {
+            "prop": "gap",
+            "value": "12px"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "hroint04",
+        "selector": ".hero-role",
+        "decls": [
+          {
+            "prop": "color",
+            "value": "var(--couleur-1)"
+          },
+          {
+            "prop": "background-color",
+            "value": "var(--couleur-2)"
+          },
+          {
+            "prop": "font-family",
+            "value": "\"Minitel Regular\", monospace"
+          },
+          {
+            "prop": "font-size",
+            "value": "clamp(30px, min(2.6vw, 5.4svh), 48px)"
+          },
+          {
+            "prop": "letter-spacing",
+            "value": "-0.19em"
+          },
+          {
+            "prop": "line-height",
+            "value": "1.1"
+          },
+          {
+            "prop": "padding",
+            "value": "0.15em 0.55em 0.15em 0.35em"
+          },
+          {
+            "prop": "display",
+            "value": "block"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "hroint05",
+        "selector": ".hero-contact",
+        "decls": [
+          {
+            "prop": "display",
+            "value": "flex"
+          },
+          {
+            "prop": "flex-wrap",
+            "value": "wrap"
+          },
+          {
+            "prop": "align-items",
+            "value": "center"
+          },
+          {
+            "prop": "gap",
+            "value": "calc(var(--space-s) * 2)"
+          },
+          {
+            "prop": "margin",
+            "value": "calc(var(--space-s) * 2) 0 0"
+          },
+          {
+            "prop": "padding",
+            "value": "0.45em 0.8em"
+          },
+          {
+            "prop": "background-color",
+            "value": "var(--couleur-1)"
+          },
+          {
+            "prop": "border",
+            "value": "2px solid var(--noir)"
+          },
+          {
+            "prop": "color",
+            "value": "var(--noir)"
+          },
+          {
+            "prop": "font-family",
+            "value": "\"Minitel Regular\", monospace"
+          },
+          {
+            "prop": "font-size",
+            "value": "12px"
+          },
+          {
+            "prop": "letter-spacing",
+            "value": "-0.12em"
+          },
+          {
+            "prop": "line-height",
+            "value": "1.2"
+          },
+          {
+            "prop": "margin-top",
+            "value": "0px"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "hroint06",
+        "selector": ".hero-contact-label",
+        "decls": [
+          {
+            "prop": "color",
+            "value": "var(--couleur-2)"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "hroint07",
+        "selector": ".hero-contact-link",
+        "decls": [
+          {
+            "prop": "color",
+            "value": "var(--noir)"
+          },
+          {
+            "prop": "text-decoration",
+            "value": "none"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "hroint08",
+        "selector": ".hero-contact-link:hover",
+        "decls": [
+          {
+            "prop": "color",
+            "value": "var(--couleur-2)"
+          },
+          {
+            "prop": "text-decoration",
+            "value": "underline"
           }
         ]
       },
@@ -29186,6 +29873,14 @@
           {
             "prop": "width",
             "value": "100%"
+          },
+          {
+            "prop": "height",
+            "value": "206px"
+          },
+          {
+            "prop": "padding-top",
+            "value": "140px"
           }
         ]
       },
@@ -29937,7 +30632,7 @@
           },
           {
             "prop": "display",
-            "value": "flex"
+            "value": "none"
           },
           {
             "prop": "flex-direction",
@@ -29977,7 +30672,7 @@
           },
           {
             "prop": "width",
-            "value": "42.0582%"
+            "value": "calc(42.0582% + var(--collage-label-extra))"
           },
           {
             "prop": "z-index",
@@ -33428,11 +34123,11 @@
         "decls": [
           {
             "prop": "left",
-            "value": "6.2640%"
+            "value": "calc(6.2640% - var(--collage-label-extra))"
           },
           {
             "prop": "width",
-            "value": "39.1499%"
+            "value": "calc(39.1499% + var(--collage-label-extra))"
           }
         ]
       },
@@ -33444,11 +34139,11 @@
         "decls": [
           {
             "prop": "left",
-            "value": "6.2640%"
+            "value": "calc(6.2640% - var(--collage-label-extra))"
           },
           {
             "prop": "width",
-            "value": "37.2483%"
+            "value": "calc(37.2483% + var(--collage-label-extra))"
           }
         ]
       },
@@ -33460,7 +34155,7 @@
         "decls": [
           {
             "prop": "width",
-            "value": "35.2349%"
+            "value": "calc(35.2349% + var(--collage-label-extra))"
           }
         ]
       },
@@ -33484,7 +34179,7 @@
         "decls": [
           {
             "prop": "width",
-            "value": "23.4899%"
+            "value": "calc(23.4899% + var(--collage-label-extra))"
           }
         ]
       },
@@ -33508,7 +34203,7 @@
         "decls": [
           {
             "prop": "width",
-            "value": "31.8792%"
+            "value": "calc(31.8792% + var(--collage-label-extra))"
           }
         ]
       },
@@ -33532,11 +34227,11 @@
         "decls": [
           {
             "prop": "left",
-            "value": "6.2640%"
+            "value": "calc(6.2640% - var(--collage-label-extra))"
           },
           {
             "prop": "width",
-            "value": "28.0761%"
+            "value": "calc(28.0761% + var(--collage-label-extra))"
           }
         ]
       },
@@ -33840,7 +34535,527 @@
         "decls": [
           {
             "prop": "display",
+            "value": "grid"
+          },
+          {
+            "prop": "height",
+            "value": "calc(var(--collage-hero-top-mobile) + var(--collage-hero-width-mobile) * 0.8736 + 8 * var(--collage-step))"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "hromob03",
+        "selector": ".hero-intro",
+        "media": "(max-width: 809px)",
+        "decls": [
+          {
+            "prop": "padding-bottom",
+            "value": "var(--space-section-mobile)"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "hromob04",
+        "selector": ".hero-name",
+        "media": "(max-width: 809px)",
+        "decls": [
+          {
+            "prop": "font-size",
+            "value": "min(68px, 9.2vw)"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "hromob05",
+        "selector": ".hero-role",
+        "media": "(max-width: 809px)",
+        "decls": [
+          {
+            "prop": "font-size",
+            "value": "min(30px, 6vw)"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "hromob06",
+        "selector": ".hero-contact",
+        "media": "(max-width: 809px)",
+        "decls": [
+          {
+            "prop": "font-size",
+            "value": "min(26px, 4.4vw)"
+          },
+          {
+            "prop": "gap",
+            "value": "var(--space-s)"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "hromob11",
+        "selector": ".section2-box",
+        "media": "(max-width: 809px)",
+        "decls": [
+          {
+            "prop": "width",
+            "value": "var(--collage-hero-width-mobile)"
+          },
+          {
+            "prop": "top",
+            "value": "var(--collage-hero-top-mobile)"
+          },
+          {
+            "prop": "margin-top",
+            "value": "var(--collage-hero-top-mobile)"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "hromob12",
+        "selector": ".section2-box-box",
+        "media": "(max-width: 809px)",
+        "decls": [
+          {
+            "prop": "left",
+            "value": "calc(50% - 50vw + var(--page-gutter))"
+          },
+          {
+            "prop": "width",
+            "value": "calc(100vw - 2 * var(--page-gutter))"
+          },
+          {
+            "prop": "top",
+            "value": "auto"
+          },
+          {
+            "prop": "bottom",
+            "value": "3%"
+          },
+          {
+            "prop": "transform",
             "value": "none"
+          },
+          {
+            "prop": "text-align",
+            "value": "left"
+          },
+          {
+            "prop": "z-index",
+            "value": "11"
+          },
+          {
+            "prop": "background-color",
+            "value": "var(--couleur-1)"
+          },
+          {
+            "prop": "border",
+            "value": "1px solid var(--noir)"
+          },
+          {
+            "prop": "padding",
+            "value": "12px 14px"
+          },
+          {
+            "prop": "min-height",
+            "value": "160px"
+          },
+          {
+            "prop": "align-items",
+            "value": "flex-start"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "hromob13",
+        "selector": ".section2-box-box-3",
+        "media": "(max-width: 809px)",
+        "decls": [
+          {
+            "prop": "left",
+            "value": "calc(50% - 50vw + var(--page-gutter))"
+          },
+          {
+            "prop": "width",
+            "value": "calc(100vw - 2 * var(--page-gutter))"
+          },
+          {
+            "prop": "top",
+            "value": "auto"
+          },
+          {
+            "prop": "bottom",
+            "value": "3%"
+          },
+          {
+            "prop": "transform",
+            "value": "none"
+          },
+          {
+            "prop": "text-align",
+            "value": "left"
+          },
+          {
+            "prop": "z-index",
+            "value": "12"
+          },
+          {
+            "prop": "background-color",
+            "value": "var(--couleur-1)"
+          },
+          {
+            "prop": "border",
+            "value": "1px solid var(--noir)"
+          },
+          {
+            "prop": "padding",
+            "value": "12px 14px"
+          },
+          {
+            "prop": "min-height",
+            "value": "160px"
+          },
+          {
+            "prop": "align-items",
+            "value": "flex-start"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "hromob14",
+        "selector": ".section2-box-box-2",
+        "media": "(max-width: 809px)",
+        "decls": [
+          {
+            "prop": "left",
+            "value": "calc(50% - 50vw + var(--page-gutter))"
+          },
+          {
+            "prop": "width",
+            "value": "calc(100vw - 2 * var(--page-gutter))"
+          },
+          {
+            "prop": "top",
+            "value": "auto"
+          },
+          {
+            "prop": "bottom",
+            "value": "3%"
+          },
+          {
+            "prop": "transform",
+            "value": "none"
+          },
+          {
+            "prop": "text-align",
+            "value": "left"
+          },
+          {
+            "prop": "z-index",
+            "value": "13"
+          },
+          {
+            "prop": "background-color",
+            "value": "var(--couleur-1)"
+          },
+          {
+            "prop": "border",
+            "value": "1px solid var(--noir)"
+          },
+          {
+            "prop": "padding",
+            "value": "12px 14px"
+          },
+          {
+            "prop": "min-height",
+            "value": "160px"
+          },
+          {
+            "prop": "align-items",
+            "value": "flex-start"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "hromob15",
+        "selector": ".section2-box-box-4",
+        "media": "(max-width: 809px)",
+        "decls": [
+          {
+            "prop": "left",
+            "value": "calc(50% - 50vw + var(--page-gutter))"
+          },
+          {
+            "prop": "width",
+            "value": "calc(100vw - 2 * var(--page-gutter))"
+          },
+          {
+            "prop": "top",
+            "value": "auto"
+          },
+          {
+            "prop": "bottom",
+            "value": "3%"
+          },
+          {
+            "prop": "transform",
+            "value": "none"
+          },
+          {
+            "prop": "text-align",
+            "value": "left"
+          },
+          {
+            "prop": "z-index",
+            "value": "14"
+          },
+          {
+            "prop": "background-color",
+            "value": "var(--couleur-1)"
+          },
+          {
+            "prop": "border",
+            "value": "1px solid var(--noir)"
+          },
+          {
+            "prop": "padding",
+            "value": "12px 14px"
+          },
+          {
+            "prop": "min-height",
+            "value": "160px"
+          },
+          {
+            "prop": "align-items",
+            "value": "flex-start"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "hromob16",
+        "selector": ".caption-knee",
+        "media": "(max-width: 809px)",
+        "decls": [
+          {
+            "prop": "left",
+            "value": "calc(50% - 50vw + var(--page-gutter))"
+          },
+          {
+            "prop": "width",
+            "value": "calc(100vw - 2 * var(--page-gutter))"
+          },
+          {
+            "prop": "top",
+            "value": "auto"
+          },
+          {
+            "prop": "bottom",
+            "value": "3%"
+          },
+          {
+            "prop": "transform",
+            "value": "none"
+          },
+          {
+            "prop": "text-align",
+            "value": "left"
+          },
+          {
+            "prop": "z-index",
+            "value": "15"
+          },
+          {
+            "prop": "background-color",
+            "value": "var(--couleur-1)"
+          },
+          {
+            "prop": "border",
+            "value": "1px solid var(--noir)"
+          },
+          {
+            "prop": "padding",
+            "value": "12px 14px"
+          },
+          {
+            "prop": "min-height",
+            "value": "160px"
+          },
+          {
+            "prop": "align-items",
+            "value": "flex-start"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "hromob17",
+        "selector": ".section2-box-box-5",
+        "media": "(max-width: 809px)",
+        "decls": [
+          {
+            "prop": "left",
+            "value": "calc(50% - 50vw + var(--page-gutter))"
+          },
+          {
+            "prop": "width",
+            "value": "calc(100vw - 2 * var(--page-gutter))"
+          },
+          {
+            "prop": "top",
+            "value": "auto"
+          },
+          {
+            "prop": "bottom",
+            "value": "3%"
+          },
+          {
+            "prop": "transform",
+            "value": "none"
+          },
+          {
+            "prop": "text-align",
+            "value": "left"
+          },
+          {
+            "prop": "z-index",
+            "value": "16"
+          },
+          {
+            "prop": "background-color",
+            "value": "var(--couleur-1)"
+          },
+          {
+            "prop": "border",
+            "value": "1px solid var(--noir)"
+          },
+          {
+            "prop": "padding",
+            "value": "12px 14px"
+          },
+          {
+            "prop": "min-height",
+            "value": "160px"
+          },
+          {
+            "prop": "align-items",
+            "value": "flex-start"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "hromob18",
+        "selector": ".section2-box-box-box",
+        "media": "(max-width: 809px)",
+        "decls": [
+          {
+            "prop": "display",
+            "value": "none"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "hromob19",
+        "selector": ".section2-box-box-2-box",
+        "media": "(max-width: 809px)",
+        "decls": [
+          {
+            "prop": "display",
+            "value": "none"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "hromob20",
+        "selector": ".section2-box-box-3-box",
+        "media": "(max-width: 809px)",
+        "decls": [
+          {
+            "prop": "display",
+            "value": "none"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "hromob21",
+        "selector": ".section2-box-box-4-box",
+        "media": "(max-width: 809px)",
+        "decls": [
+          {
+            "prop": "display",
+            "value": "none"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "hromob22",
+        "selector": ".section2-box-box-5-box",
+        "media": "(max-width: 809px)",
+        "decls": [
+          {
+            "prop": "display",
+            "value": "none"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "hromob23",
+        "selector": ".caption-knee-line",
+        "media": "(max-width: 809px)",
+        "decls": [
+          {
+            "prop": "display",
+            "value": "none"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "hromob24",
+        "selector": ".collage-label-text",
+        "media": "(max-width: 809px)",
+        "decls": [
+          {
+            "prop": "font-size",
+            "value": "var(--text-body)"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "hromob25",
+        "selector": ".collage-label-title",
+        "media": "(max-width: 809px)",
+        "decls": [
+          {
+            "prop": "font-size",
+            "value": "var(--text-body)"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "hromob26",
+        "selector": ".collage-label-number",
+        "media": "(max-width: 809px)",
+        "decls": [
+          {
+            "prop": "font-size",
+            "value": "var(--text-body)"
           }
         ]
       },
@@ -33872,7 +35087,7 @@
           },
           {
             "prop": "display",
-            "value": "flex"
+            "value": "none"
           }
         ]
       },
@@ -36716,6 +37931,39 @@
       },
       {
         "item": "rule",
+        "id": "mi2pjgqs",
+        "selector": ".hero-role.list-item",
+        "decls": [
+          {
+            "prop": "font-size",
+            "value": "29.006px"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "y527egyw",
+        "selector": ".hero-role.list-item-2",
+        "decls": [
+          {
+            "prop": "font-size",
+            "value": "29.006px"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "lcqlay2j",
+        "selector": ".hero-role.list-item-3",
+        "decls": [
+          {
+            "prop": "font-size",
+            "value": "30.006px"
+          }
+        ]
+      },
+      {
+        "item": "rule",
         "id": "prw00011",
         "selector": ".project-list",
         "media": "(max-width: 809px)",
@@ -36787,6 +38035,42 @@
           {
             "prop": "margin",
             "value": "0 0 0 calc(28px + var(--space-text))"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "hromob27",
+        "selector": ".hero-role.list-item",
+        "media": "(max-width: 809px)",
+        "decls": [
+          {
+            "prop": "font-size",
+            "value": "min(29px, 6.2vw)"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "hromob28",
+        "selector": ".hero-role.list-item-2",
+        "media": "(max-width: 809px)",
+        "decls": [
+          {
+            "prop": "font-size",
+            "value": "min(29px, 6.2vw)"
+          }
+        ]
+      },
+      {
+        "item": "rule",
+        "id": "hromob29",
+        "selector": ".hero-role.list-item-3",
+        "media": "(max-width: 809px)",
+        "decls": [
+          {
+            "prop": "font-size",
+            "value": "min(30px, 6.2vw)"
           }
         ]
       }
