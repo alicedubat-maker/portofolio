@@ -1,0 +1,5 @@
+# Redirections (Revel : Paramètres › Navigation › Redirections)
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule ^lensmbl/?$ /projets/lensmbl/ [R=301,L,NE]
+</IfModule>
